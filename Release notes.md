@@ -1,5 +1,10 @@
 # Release notes
 
+## v2.0.1
+### Improvements
+- Speed optimizations for document scanning
+- Internal improvements on Biometrics
+
 ## v2.0.0
 2.0.0 is a new major version. To upgrade from 1.x, follow the [migration guide](Migration%20guide.md).
 
