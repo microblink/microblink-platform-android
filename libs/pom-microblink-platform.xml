@@ -4,7 +4,7 @@
   <modelVersion>4.0.0</modelVersion>
   <groupId>com.microblink</groupId>
   <artifactId>microblink-platform</artifactId>
-  <version>2.0.0</version>
+  <version>2.0.1</version>
   <packaging>aar</packaging>
   <name>Microblink Platform SDK for Android</name>
   <description>Microblink Platform Android SDK enables seamless and secure user authentication by integrating advanced identity verification features, such as document scanning, facial recognition, and real-time validation, into your application.</description>
@@ -31,7 +31,7 @@
     <dependency>
       <groupId>com.microblink</groupId>
       <artifactId>microblink-platform-engine</artifactId>
-      <version>2.0.0</version>
+      <version>2.0.1</version>
       <scope>compile</scope>
     </dependency>
     <dependency>
